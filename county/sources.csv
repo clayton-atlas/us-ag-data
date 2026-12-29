@@ -1,0 +1,47 @@
+table_name,source,url,pulled
+afida_foreign_land,USDA FSA AFIDA detailed holdings data (summed by county/state and country); USDA FSA AFIDA detailed holdings data,https://www.fsa.usda.gov/sites/default/files/2024-12/AFIDA%20YR2022%20Holdings%20Data.xlsx,2026-12-23
+ag_truckers,FMCSA Company Census File,https://data.transportation.gov/d/az4n-8mr2,2026-12-29
+bridges,"Federal Highway Administration, National Bridge Inventory (via BTS National Transportation Atlas)",https://geodata.bts.gov/datasets/national-bridge-inventory,2026-12-28
+building_permits_county,US Census Bureau Building Permits Survey,https://www2.census.gov/econ/bps/County/,2026-12-25
+business_dynamics_county,US Census Bureau Business Dynamics Statistics,https://www.census.gov/data/datasets/time-series/econ/bds/bds-datasets.html,2026-12-25
+census_ag_county,USDA NASS Quick Stats bulk file,https://www.nass.usda.gov/sites/default/files/datasets/qs.census2017.txt.gz,2026-12-22
+climate_county_monthly,NOAA NCEI nClimDiv county data,https://www.ncei.noaa.gov/pub/data/cirs/climdiv/,2026-12-22
+cropland_county,USDA NASS Cropland Data Layer county pixel counts,https://www.nass.usda.gov/sites/default/files/Research_and_Science/Cropland/docs/County_Pixel_Count.zip,2026-12-22
+crp_enrollment_county,"USDA FSA CRP History by County 1986-2025; USDA FSA CRP Practices by County, September 2025; USDA FSA CRP Monthly Summary, October 2026",https://www.fsa.usda.gov/sites/default/files/2025-12/CRPPracticesbyCountySEP25.xlsx,2026-12-22
+disaster_declarations,OpenFEMA Disaster Declarations Summaries v2,https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries,2026-12-22
+drought_county_weekly,U.S. Drought Monitor (NDMC/USDA/NOAA) data services,https://usdmdataservices.unl.edu/api/CountyStatistics/,2026-12-22
+ers_county_codes,USDA Economic Research Service,https://www.ers.usda.gov/data-products/county-typology-codes,2026-12-25
+federal_food_contracts,"USAspending.gov custom award download (contract transactions), PSC group 89",https://api.usaspending.gov/api/v2/download/transactions/,2026-12-23
+food_environment_atlas,USDA ERS Food Environment Atlas,https://www.ers.usda.gov/media/5570/food-environment-atlas-csv-files.zip,2026-12-23
+freight_terminals,"US Army Engineer Research and Development Center, US Freight Transload Facilities (hosted by US DOT); Bureau of Transportation Statistics, National Transportation Atlas Database",https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/ERDC_US_Freight_Transload_Facilities/FeatureServer,2026-12-28
+fsa_arc_county_yields,"USDA FSA ARC-CO county yields, revenues and payment rates",https://www.fsa.usda.gov/resources/programs/arc-plc/program-data,2026-12-25
+fsa_base_acres_county,USDA FSA ARC/PLC base acres and PLC yields,https://www.fsa.usda.gov/resources/programs/arc-plc/program-data,2026-12-25
+fsa_crop_acreage_county,USDA FSA Crop Acreage Data (FOIA electronic reading room),https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/crop-acreage-data,2026-12-25
+fsa_payments_county,USDA FSA payment files (FOIA electronic reading room),https://www.fsa.usda.gov/tools/informational/freedom-information-act-foia/electronic-reading-room/frequently-requested/payment-files,2026-12-23
+fsis_establishments,USDA FSIS MPI Directory by Establishment Name,https://www.fsis.usda.gov/sites/default/files/media_file/documents/MPI_Directory_by_Establishment_Name.csv,2026-12-22
+h2a_worksites,DOL SeasonalJobs.dol.gov 9142A data feed,https://seasonaljobs.dol.gov/feeds,2026-12-23
+house_price_index_county,FHFA annual county House Price Index (developmental),https://www.fhfa.gov/hpi/download/annual/hpi_at_county.xlsx,2026-12-25
+irrigated_acres_county,"LANID-US, Landsat-based Irrigation Dataset (Xie and Lark), CC BY 4.0",https://doi.org/10.5281/zenodo.5548555,2026-12-23
+irrigated_crop_insurance_county,USDA RMA Summary of Business by Type/Practice/Unit Structure,https://pubfs-rma.fpac.usda.gov/pub/Web_Data_Files/Summary_of_Business/state_county_crop/sobtpu_1999.zip,2026-12-25
+nass_cash_rents_county,USDA NASS Quick Stats bulk file,https://www.nass.usda.gov/sites/default/files/datasets/qs.economics_20261222.txt.gz,2026-12-22
+nass_crops_county,USDA NASS Quick Stats bulk file,https://www.nass.usda.gov/sites/default/files/datasets/qs.crops_20261222.txt.gz,2026-12-22
+nass_livestock_county,USDA NASS Quick Stats bulk file,https://www.nass.usda.gov/sites/default/files/datasets/qs.animals_products_20261222.txt.gz,2026-12-22
+organic_crop_insurance_county,USDA RMA Summary of Business by Type/Practice/Unit Structure,https://pubfs-rma.fpac.usda.gov/pub/Web_Data_Files/Summary_of_Business/state_county_crop/sobtpu_1999.zip,2026-12-25
+organic_operations,USDA AMS Organic INTEGRITY Database monthly snapshot,https://organic.ams.usda.gov/integrity/Reports/DataHistory,2026-12-23
+pesticide_use_county,"US Geological Survey, Pesticide National Synthesis Project",https://water.usgs.gov/nawqa/pnsp/usage/maps/county-level/PesticideUseEstimates/EPest.county.estimates.1992.txt,2026-12-25
+population_county,"Census Bureau, Population Estimates Program",https://www.census.gov/programs-surveys/popest.html,2026-12-23
+poverty_county,US Census Bureau SAIPE,https://www2.census.gov/programs-surveys/saipe/datasets/,2026-12-22
+qcew_county,BLS Quarterly Census of Employment and Wages,https://www.bls.gov/cew/downloadable-data-files.htm,2026-12-22
+rma_cause_of_loss,USDA RMA Cause of Loss (summary of business with month),https://pubfs-rma.fpac.usda.gov/pub/Web_Data_Files/Summary_of_Business/cause_of_loss/colsom_1989.zip,2026-12-22
+rma_summary_of_business,USDA RMA Summary of Business (state/county/crop with coverage level),https://pubfs-rma.fpac.usda.gov/pub/Web_Data_Files/Summary_of_Business/state_county_crop/sobcov_1989.zip,2026-12-22
+road_condition_county,"Federal Highway Administration, Highway Performance Monitoring System 2024",https://data.transportation.gov/d/42um-tgh5,2026-12-28
+sba_loans_food_farm,SBA 7(a) and 504 FOIA loan data,https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_504_FY1991_FY2009_asof_260930.csv,2026-12-25
+snap_participation,"USDA FNS SNAP monthly state participation; USDA FNS SNAP bi-annual (January and July) project-area data, FNS-388A",https://www.fna.usda.gov/sites/default/files/resource-files/snap-zip-fns388a-2.zip,2026-12-23
+snap_retailers_history,USDA FNS Historical SNAP Retailer Locator Data 2005-2025,https://www.fns.usda.gov/sites/default/files/resource-files/snap-retailer-locator-data2005-2025.zip,2026-12-22
+soil_productivity_county,"USDA NRCS Soil Data Access (SSURGO), NCCPI v3",https://sdmdataaccess.nrcs.usda.gov/Tabular/post.rest,2026-12-25
+soils_county,USDA NRCS Soil Data Access (SSURGO),https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest,2026-12-22
+storm_events,NOAA NCEI Storm Events Database (details),https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1950_c20260323.csv.gz,2026-12-25
+ttb_permits,TTB FOIA List of Permittees,https://www.ttb.gov/public-information/foia/list-of-permittees,2026-12-23
+water_docks,"US Army Corps of Engineers, Navigation and Civil Works open data",https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/Docks/FeatureServer/0,2026-12-28
+weather_county_daily_season,NOAA NCEI nClimGrid-Daily v1.0.0 county averages (NOAA Open Data bucket),https://noaa-nclimgrid-daily-pds.s3.amazonaws.com/access/averages/,2026-12-25
+weather_county_wheat_season,NOAA NCEI nClimGrid-Daily v1.0.0 county averages (NOAA Open Data bucket),https://noaa-nclimgrid-daily-pds.s3.amazonaws.com/access/averages/,2026-12-26
